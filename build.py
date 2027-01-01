@@ -96,8 +96,8 @@ for i, row in enumerate(rows):
 NAV = {"extensions": "Browser", "tools": "Mac & MCP", "network": "Network", "activity": "Activity"}
 nav = "".join(f'<a href="#{g["id"]}">{NAV.get(g["id"], g["title"])}</a>' for g in data["groups"])
 
-desc = ("Developer tools by Sankha Cooray: Chrome extensions, a Claude usage meter, Shotlink and MCP servers, "
-        "plus the shared plumbing behind sankhacooray.com.")
+desc = ("Chrome extensions, Mac and Android utilities, MCP servers for Claude, and the shared plumbing behind "
+        "sankhacooray.com — all built by Sankha Cooray.")
 assert 120 <= len(desc) <= 160, len(desc)
 
 out = tpl.replace("{{GROUPS}}", "\n".join(groups)).replace("{{NAV}}", nav).replace("{{DESC}}", e(desc))

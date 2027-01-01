@@ -4,25 +4,28 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>dev — Sankha Cooray · developer tools</title>
-<meta name="description" content="Developer tools by Sankha Cooray: Chrome extensions, a Claude usage meter, Shotlink and MCP servers, plus the shared plumbing behind sankhacooray.com.">
+<meta name="description" content="Chrome extensions, Mac and Android utilities, MCP servers for Claude, and the shared plumbing behind sankhacooray.com — all built by Sankha Cooray.">
 <link rel="canonical" href="https://dev.sankhacooray.com/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="dev · Sankha Cooray">
 <meta property="og:title" content="dev — Sankha Cooray · developer tools">
-<meta property="og:description" content="Developer tools by Sankha Cooray: Chrome extensions, a Claude usage meter, Shotlink and MCP servers, plus the shared plumbing behind sankhacooray.com.">
+<meta property="og:description" content="Chrome extensions, Mac and Android utilities, MCP servers for Claude, and the shared plumbing behind sankhacooray.com — all built by Sankha Cooray.">
 <meta property="og:url" content="https://dev.sankhacooray.com/">
 <meta property="og:image" content="https://dev.sankhacooray.com/og.png?v=1">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="dev.sankhacooray.com: developer tools, with Claude Meter, Shotlink, Config Copilot and Export Tabs">
+<meta property="og:image:alt" content="dev.sankhacooray.com: developer tools, with Claude Meter, Shotlink, Config Copilot and Tab Export">
 <meta property="og:locale" content="en_SG">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="dev — Sankha Cooray · developer tools">
-<meta name="twitter:description" content="Developer tools by Sankha Cooray: Chrome extensions, a Claude usage meter, Shotlink and MCP servers, plus the shared plumbing behind sankhacooray.com.">
+<meta name="twitter:description" content="Chrome extensions, Mac and Android utilities, MCP servers for Claude, and the shared plumbing behind sankhacooray.com — all built by Sankha Cooray.">
 <meta name="twitter:image" content="https://dev.sankhacooray.com/og.png?v=1">
-<meta name="twitter:image:alt" content="dev.sankhacooray.com: developer tools, with Claude Meter, Shotlink, Config Copilot and Export Tabs">
+<meta name="twitter:image:alt" content="dev.sankhacooray.com: developer tools, with Claude Meter, Shotlink, Config Copilot and Tab Export">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Sankha Cooray","url":"https://dev.sankhacooray.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Config Copilot"},{"@type":"ListItem","position":2,"name":"Tab Export"},{"@type":"ListItem","position":3,"name":"Passkey"},{"@type":"ListItem","position":4,"name":"Claude Meter"},{"@type":"ListItem","position":5,"name":"Heirloom"},{"@type":"ListItem","position":6,"name":"Shotlink"},{"@type":"ListItem","position":7,"name":"Outlook MCP"},{"@type":"ListItem","position":8,"name":"Skilldex"},{"@type":"ListItem","position":9,"name":"ShopScout"}]}</script>
 
 <link rel="icon" type="image/svg+xml" href="/icon.svg">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
@@ -101,7 +104,7 @@ main{display:block}
 .group > .wrap{width:100%;box-sizing:border-box}
 .eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 h1{font-family:var(--serif);font-weight:400;font-size:clamp(64px,13vh,132px);line-height:.92;margin:.08em 0 .05em;letter-spacing:-.02em}
-h1 .dot{color:var(--accent);animation:blink 1.1s steps(1) infinite}
+h1.blink::after{content:"_";color:var(--accent);animation:blink 1.1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .sub{font-family:var(--serif);font-size:clamp(26px,4.2vh,40px);line-height:1.15;margin:0;color:var(--dim)}
 .lede{font-size:clamp(16px,2.25vh,19px);color:var(--dim);max-width:58ch;margin:clamp(12px,2.2vh,22px) 0 0}
@@ -241,7 +244,7 @@ h1 .dot{color:var(--accent);animation:blink 1.1s steps(1) infinite}
   <section class="group" data-solo id="top"><div class="wrap hero">
     <div>
       <div class="eyebrow">Tools by Sankha Cooray</div>
-      <h1>dev<span class="dot">_</span></h1>
+      <h1 class="blink">dev</h1>
       <p class="sub">Small tools for people who build</p>
       <p class="lede">Chrome extensions that take the chores out of web consoles, Mac and Android utilities that feed Claude what it needs, and the shared plumbing that keeps every sankhacooray.com site in step.</p>
       <p class="role-line">All of it is <b>mine</b>, built and run under BSCLab and sankhacooray. The live GitHub activity view now sits under <a href="/activity/">Activity</a>.</p>
